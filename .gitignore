@@ -1,0 +1,13 @@
+# OS X
+.DS_Store
+
+# Secrets and Private Keys
+ssh/
+*.pem
+*.key
+.env
+.env.*
+
+# Local overrides
+local.zsh
+local.nvim

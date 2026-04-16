@@ -1,0 +1,2 @@
+cask "raycast"
+cask "rectangle"
