@@ -11,6 +11,7 @@ defaults write com.apple.dock "autohide-delay" -float "0"
 defaults write com.apple.dock "show-recents" -bool "false"
 defaults write com.apple.dock "mineffect" -string "scale"
 defaults write com.apple.dock "static-only" -bool "true"
+defaults write com.apple.dock "expose-all-group" -bool "false"
 #defaults write com.apple.dock "scroll-to-open" -bool "false"
 
 killall Dock
@@ -30,6 +31,9 @@ defaults write NSGlobalDomain "NSToolbarTitleViewRolloverDelay" -float "0"
 defaults write NSGlobalDomain "NSTableViewDefaultSizeMode" -int "1"
 defaults write com.apple.finder "_FXEnableColumnAutoSizing" -bool "false"
 
+mkdir -p ~/Screenshots
+defaults write com.apple.screencapture location -string "~/Screenshots"
+
 killall Finder
 echo "Applying Keyboard settings..."
 
@@ -37,6 +41,7 @@ defaults write NSGlobalDomain "ApplePressAndHoldEnabled" -bool "false"
 defaults write NSGlobalDomain AppleKeyboardUIMode -int "2"
 defaults write NSGlobalDomain NSAutomaticPeriodSubstitutionEnabled -bool false
 defaults write NSGlobalDomain NSMenuEnableActionImages -bool false
+defaults write NSGlobalDomain NSQuitAlwaysConfirms -bool "false"
 
 echo "Applying Textedit settings..."
 
